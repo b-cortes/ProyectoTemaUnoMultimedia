@@ -39,6 +39,14 @@
         <activity
             android:name=".UrlActivity"
             android:exported="false" />
+
+        <activity
+            android:name=".DadosActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".ChistesActivity"
+            android:exported="false" />
     </application>
 
 </manifest>

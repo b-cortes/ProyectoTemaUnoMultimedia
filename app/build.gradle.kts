@@ -11,7 +11,7 @@ android {
     defaultConfig {
         applicationId = "com.example.proyectotema1briancortes"
         minSdk = 21
-        targetSdk = 24
+        targetSdk = 21
         versionCode = 1
         versionName = "1.0"
 
@@ -38,6 +38,7 @@ dependencies {
     implementation(libs.androidx.constraintlayout)
     implementation(libs.androidx.core.ktx)
     implementation(libs.material)
+    implementation(libs.kotlinx.coroutines.android)
     testImplementation(libs.junit)
     androidTestImplementation(libs.androidx.espresso.core)
     androidTestImplementation(libs.androidx.junit)

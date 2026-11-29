@@ -1,0 +1,98 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/fondo"
+    android:fitsSystemWindows="true"
+    android:gravity="center_horizontal"
+    android:orientation="vertical"
+    android:padding="16dp"
+    tools:context=".DadosActivity">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/dados_titulo"
+        android:textColor="@color/dorado"
+        android:textSize="28sp"
+        android:textStyle="bold" />
+
+    <ImageButton
+        android:id="@+id/btnTirar"
+        android:layout_width="110dp"
+        android:layout_height="110dp"
+        android:layout_marginTop="12dp"
+        android:background="@color/fondo_claro"
+        android:contentDescription="@string/tirar"
+        android:padding="10dp"
+        android:scaleType="fitCenter"
+        android:src="@drawable/vaso" />
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="4dp"
+        android:text="@string/pulsa_cubilete"
+        android:textColor="@color/azul_magia" />
+
+    <LinearLayout
+        android:layout_width="wrap_content"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:layout_marginTop="12dp"
+        android:gravity="center_vertical"
+        android:orientation="horizontal">
+
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+
+            <ImageView
+                android:id="@+id/imgDado1"
+                style="@style/Dado"
+                android:contentDescription="@string/dado"
+                android:src="@drawable/dado1" />
+
+            <ImageView
+                android:id="@+id/imgDado2"
+                style="@style/Dado"
+                android:contentDescription="@string/dado"
+                android:src="@drawable/dado2" />
+
+            <ImageView
+                android:id="@+id/imgDado3"
+                style="@style/Dado"
+                android:contentDescription="@string/dado"
+                android:src="@drawable/dado3" />
+        </LinearLayout>
+
+        <ImageView
+            android:id="@+id/imgCarta"
+            android:layout_width="120dp"
+            android:layout_height="180dp"
+            android:layout_marginStart="24dp"
+            android:contentDescription="@string/carta"
+            android:scaleType="fitCenter" />
+    </LinearLayout>
+
+    <TextView
+        android:id="@+id/tvResultado"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:textColor="@color/dorado"
+        android:textSize="48sp"
+        android:textStyle="bold" />
+
+    <Button
+        android:id="@+id/btnVolver"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
+        android:backgroundTint="@color/principal"
+        android:text="@string/volver"
+        android:textColor="@color/texto" />
+
+</LinearLayout>

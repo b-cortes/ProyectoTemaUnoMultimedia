@@ -22,22 +22,17 @@
             android:id="@+id/tvConfigTitulo"
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
-            android:layout_marginBottom="40dp"
+            android:layout_marginBottom="24dp"
             android:text="@string/config_titulo"
             android:textColor="@color/dorado"
             android:textSize="30sp"
             android:textStyle="bold" />
 
-        <!-- Campo nombre -->
         <TextView
             android:id="@+id/tvLabelNombre"
-            android:layout_width="wrap_content"
-            android:layout_height="wrap_content"
-            android:letterSpacing="0.15"
+            style="@style/EtiquetaConfig"
             android:text="@string/label_nombre"
-            android:textColor="@color/dorado"
-            android:textSize="12sp"
-            android:textStyle="bold" />
+            android:textColor="@color/dorado" />
 
         <EditText
             android:id="@+id/etNombre"
@@ -49,17 +44,11 @@
             android:textColor="@color/texto"
             android:textColorHint="@color/texto_suave" />
 
-        <!-- Campo teléfono -->
         <TextView
             android:id="@+id/tvLabelTelefono"
-            android:layout_width="wrap_content"
-            android:layout_height="wrap_content"
-            android:layout_marginTop="24dp"
-            android:letterSpacing="0.15"
+            style="@style/EtiquetaConfig"
             android:text="@string/label_telefono"
-            android:textColor="@color/azul_magia"
-            android:textSize="12sp"
-            android:textStyle="bold" />
+            android:textColor="@color/azul_magia" />
 
         <EditText
             android:id="@+id/etTelefono"
@@ -71,16 +60,119 @@
             android:textColor="@color/texto"
             android:textColorHint="@color/texto_suave" />
 
+        <TextView
+            style="@style/EtiquetaConfig"
+            android:text="@string/label_fecha"
+            android:textColor="@color/dorado" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="4dp"
+            android:gravity="center_vertical"
+            android:orientation="horizontal">
+
+            <Button
+                android:id="@+id/btnFecha"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:backgroundTint="@color/principal"
+                android:text="@string/btn_fecha"
+                android:textColor="@color/texto" />
+
+            <TextView
+                android:id="@+id/tvFecha"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="16dp"
+                android:text="@string/sin_fecha"
+                android:textColor="@color/texto"
+                android:textSize="18sp" />
+        </LinearLayout>
+
+        <TextView
+            style="@style/EtiquetaConfig"
+            android:text="@string/label_tiempo"
+            android:textColor="@color/azul_magia" />
+
+        <Spinner
+            android:id="@+id/spTiempo"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:backgroundTint="@color/dorado"
+            android:popupBackground="@color/fondo_claro" />
+
+        <TextView
+            style="@style/EtiquetaConfig"
+            android:text="@string/label_dados"
+            android:textColor="@color/dorado" />
+
+        <RadioGroup
+            android:id="@+id/rgDados"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal">
+
+            <RadioButton
+                android:id="@+id/rbUnDado"
+                style="@style/OpcionConfig"
+                android:layout_width="0dp"
+                android:layout_weight="1"
+                android:text="@string/un_dado" />
+
+            <RadioButton
+                android:id="@+id/rbDosDados"
+                style="@style/OpcionConfig"
+                android:layout_width="0dp"
+                android:layout_weight="1"
+                android:text="@string/dos_dados" />
+
+            <RadioButton
+                android:id="@+id/rbTresDados"
+                style="@style/OpcionConfig"
+                android:layout_width="0dp"
+                android:layout_weight="1"
+                android:text="@string/tres_dados" />
+        </RadioGroup>
+
+        <TextView
+            style="@style/EtiquetaConfig"
+            android:text="@string/label_opciones"
+            android:textColor="@color/azul_magia" />
+
+        <CheckBox
+            android:id="@+id/cbCarta"
+            style="@style/OpcionConfig"
+            android:layout_width="match_parent"
+            android:text="@string/check_carta" />
+
+        <CheckBox
+            android:id="@+id/cbVozLenta"
+            style="@style/OpcionConfig"
+            android:layout_width="match_parent"
+            android:text="@string/check_voz" />
+
         <Button
             android:id="@+id/btnGuardar"
             android:layout_width="match_parent"
             android:layout_height="60dp"
-            android:layout_marginTop="48dp"
+            android:layout_marginTop="32dp"
             android:backgroundTint="@color/dorado"
             android:text="@string/btn_guardar"
             android:textColor="@color/fondo"
             android:textSize="16sp"
             android:textStyle="bold" />
+
+        <ProgressBar
+            android:id="@+id/pbCarga"
+            style="?android:attr/progressBarStyleHorizontal"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:max="100"
+            android:progressTint="@color/azul_magia"
+            android:progressBackgroundTint="@color/principal"
+            android:visibility="gone" />
 
     </LinearLayout>
 

@@ -1,7 +1,6 @@
 <resources>
     <string name="app_name">Práctica Intents Brian</string>
 
-    <!-- Configuración -->
     <string name="config_titulo">Configuración</string>
     <string name="config_subtitulo">Antes de entrar, dime quién eres y a quién quieres llamar</string>
     <string name="hint_nombre">Tu nombre</string>
@@ -11,7 +10,24 @@
     <string name="label_telefono">TELÉFONO</string>
     <string name="config_pie">Los datos se guardan en el móvil</string>
 
-    <!-- Pantalla principal -->
+    <string name="label_fecha">FECHA DE NACIMIENTO</string>
+    <string name="btn_fecha">Elegir fecha</string>
+    <string name="sin_fecha">Sin elegir</string>
+    <string name="label_tiempo">TIEMPO ENTRE TIRADAS</string>
+    <string name="label_dados">NÚMERO DE DADOS</string>
+    <string name="un_dado">1 dado</string>
+    <string name="dos_dados">2 dados</string>
+    <string name="tres_dados">3 dados</string>
+    <string name="label_opciones">OPCIONES</string>
+    <string name="check_carta">Mostrar carta al terminar la tirada</string>
+    <string name="check_voz">Voz lenta en los chistes</string>
+
+    <string-array name="tiempos">
+        <item>1 segundo</item>
+        <item>2 segundos</item>
+        <item>3 segundos</item>
+    </string-array>
+
     <string name="bienvenida">Bienvenido a mi app</string>
     <string name="imagen_principal">Imagen principal</string>
     <string name="llamada">Llamada</string>
@@ -19,8 +35,9 @@
     <string name="alarma">Alarma</string>
     <string name="compartir">Compartir</string>
     <string name="configuracion">Configuración</string>
+    <string name="dados">Dados</string>
+    <string name="chistes">Chistes</string>
 
-    <!-- Llamada y web -->
     <string name="llamar">Llamar</string>
     <string name="volver">Volver</string>
     <string name="hint_url">Ejemplo: www.marca.com</string>
@@ -29,4 +46,14 @@
     <string name="label_url">DIRECCIÓN WEB</string>
     <string name="url_nota">No hace falta poner https://, se añade solo</string>
     <string name="volver_flecha">← Volver</string>
+
+    <string name="dados_titulo">Tirada de dados</string>
+    <string name="tirar">Tirar los dados</string>
+    <string name="pulsa_cubilete">Pulsa el cubilete para tirar</string>
+    <string name="dado">Dado</string>
+    <string name="carta">Carta</string>
+
+    <string name="chistes_titulo">Chistes con voz</string>
+    <string name="chiste_inicial">Pulsa dos veces el botón para escuchar un chiste</string>
+    <string name="btn_chiste">Cuéntame un chiste</string>
 </resources>
